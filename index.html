@@ -1,0 +1,78 @@
+<!-- Made By Kudyth -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flying Toasters: Remastered</title>
+    <style>
+        canvas {
+            border: 1px solid black;
+            background: black;
+
+        }
+         body {
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+<button id="muteBtn" style="position:fixed; bottom:12px; right:102px; z-index:20; background:#c0c0c0; color:#000; border:2px solid; border-color:#fff #404040 #404040 #fff; padding:4px 10px; font-family:Tahoma, monospace; font-size:12px; font-weight:bold; cursor:pointer;">
+    Unmuted
+</button>
+
+<button id="winToggleBtn" style="position:fixed; bottom:12px; right:12px; z-index:20; background:#c0c0c0; color:#000; border:2px solid; border-color:#fff #404040 #404040 #fff; padding:4px 10px; font-family:Tahoma, monospace; font-size:12px; font-weight:bold; cursor:pointer;">
+     Settings
+</button>
+
+
+<div id="winSettings" style="display:none; position:fixed; bottom:44px; right:12px; z-index:20; width:250px; background:#c0c0c0; color:#000; border:2px solid; border-color:#fff #404040 #404040 #fff; font-family:Tahoma, monospace; font-size:12px; box-shadow:2px 2px 0 #000;">
+    
+
+    <div style="background:#000080; color:#fff; padding:3px 6px; font-weight:bold; display:flex; justify-content:space-between; align-items:center;">
+        <span>Flying Toasters Properties</span>
+        <button id="winCloseBtn" style="background:#c0c0c0; color:#000; border:1px solid; border-color:#fff #404040 #404040 #fff; width:16px; height:16px; line-height:12px; font-size:11px; font-weight:bold; cursor:pointer; padding:0;">X</button>
+    </div>
+
+
+    <div style="padding:10px;">
+
+        <fieldset style="border:1px solid #808080; padding:6px 8px; margin:0 0 8px 0;">
+            <legend>Toastiness: <span id="toastLabel">2 (Golden)</span></legend>
+            <input type="range" id="toastSlider" min="0" max="5" value="2" style="width:100%;">
+            
+
+            <div id="customTonesBox" style="display:none; margin-top:6px; padding-top:4px; border-top:1px dotted #808080;">
+                <label><input type="checkbox" class="tone-check" value="0" checked> 0 Raw</label>
+                <label><input type="checkbox" class="tone-check" value="1" checked> 1 Light</label><br>
+                <label><input type="checkbox" class="tone-check" value="2" checked> 2 Golden</label>
+                <label><input type="checkbox" class="tone-check" value="3" checked> 3 Dark</label><br>
+                <label><input type="checkbox" class="tone-check" value="4" checked> 4 Burnt</label>
+            </div>
+        </fieldset>
+
+
+        <fieldset style="border:1px solid #808080; padding:6px 8px; margin:0 0 8px 0;">
+            <legend>Spawn Delay: <span id="rateLabel">500</span>ms</legend>
+            <input type="range" id="rateSlider" min="50" max="1500" step="50" value="500" style="width:100%;">
+        </fieldset>
+
+                                  
+        <fieldset style="border:1px solid #808080; padding:6px 8px; margin:0;">
+            <legend>Included Variants</legend>
+            <label><input type="checkbox" id="chkPop" checked> Popping Toasters</label><br>
+            <label><input type="checkbox" id="chkSpin" checked> Spinning Toasters</label><br>
+            <label><input type="checkbox" id="chkJam" checked> Jam Toast</label>
+        </fieldset>
+
+    </div>
+</div>
+
+    <canvas></canvas>
+    <script src="js/canvas.js"></script>
+</body>
+</html>
+
+<!-- Made By Kudyth -->
