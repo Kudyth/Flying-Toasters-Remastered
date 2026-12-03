@@ -7,9 +7,9 @@ You can click on the canvas or screen and it would spawn toasters/toast
 
 Toastiness is just how cooked it is, if you put the slider to the max it's a custom
 
-ANYWAYS, the one YOU downloaded was the Main Repostiry, which means it's a browser if you want it's own app or yeah just download the one in
+ANYWAYS, the one YOU downloaded was the Main Repostiry (unless your looking at this from the page but yh), which means it's a browser if you want it's own app or yeah just download the one in
 Releases (https://github.com/Kudyth/Flying-Toasters-Remastered/releases/tag/V1.0.0)
 
-## License and stuff  (idk this was made by someone young)
+## License and stuff
 Base Toaster and Toast Sprites were from ( https://www.spriters-resource.com/pc_computer/flyingtoastersscreensaver/asset/206245/ )
 Code licensed under the [MIT License](LICENSE).
